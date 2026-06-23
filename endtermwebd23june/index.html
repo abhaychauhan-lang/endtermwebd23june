@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Prime Number Checker</h2>
+
+<input type="number" id="num">
+<button onclick="prime()">Check</button>
+
+<p id="result"></p>
+
+<script>
+function prime(){
+let n=parseInt(document.getElementById("num").value);
+let flag=true;
+
+if(n<=1) flag=false;
+
+for(let i=2;i<n;i++){
+if(n%i==0){
+flag=false;
+break;
+}
+}
+
+document.getElementById("result").innerHTML=
+flag?"Prime Number":"Not Prime";
+}
+</script>
+
+</body>
+</html>
